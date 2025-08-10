@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+
+    background-color: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+  }
+
+  
+  .container {
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+    max-width: 1440px; 
+    
+  }
+  
+  .card {
+   background-color: #2d2039;
+   padding-top: 30px;
+    border-radius: 25px;
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.3);
+    width: 300px;
+    padding: 30px;
+    position: relative;
+   padding-bottom: 55px;
+    transform: scale(1.0);
+  }
+  
+  .advice-number {
+    color: #A638f6;
+    font-size: 9px;
+    letter-spacing: 2px;
+     margin-bottom: 30px;
+    
+   
+}
+
+  
+  
+  .advice-text {
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin: 20px 0px 30px 0px;
+  color: rgb(196, 211, 211);
+  overflow-wrap: anywhere;
+  
+}
+  
+  
+  .divider {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  
+   
+   
+   
+
+   
+   
+  }
+  
+  .new-advice-btn {
+    background-color: #A638F6;
+    border: none;
+    border-radius: 50%;
+    padding: 20px;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+    z-index: 2;
+  
+    
+
+  }
+  
+  .new-advice-btn:hover {
+    background-color: #A638F6; 
+    box-shadow: 0 0 20px rgba(206, 201, 210, 0.5); 
+   
+  }
+  
+  .logo {
+    margin-top: 60px;
+  }
+  
+  .logo img {
+    transform: scale(1.0);
+  }
+  .pattern-divider-mobile {
+    display: none;
+  }
+  .pattern-divider-desktop {
+    display: block;
+    margin:0px 20px 0px 20px;
+    transform: scale(0.9);
+    
+   
+    
+    
+   
+
+    
+    }
+
+
+ /* Mobil layout */
+@media (max-width: 550px) {
+    .container {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        width: 100%;
+        font-family: 'Open Sans', sans-serif;
+        padding: 20px;
+      
+        background-color: #1a1a2e; /* Bakgrundsfärg för mobilbehållaren */
+    }
+    .pattern-divider-mobile {
+      display: block;
+      width: 80%;
+      transform: scale(1.2);
+    }
+    .pattern-divider-desktop {
+      display: none;
+    }
+
+
+    /* Logotypen överst */
+    .logo {
+       display: flex;
+       margin-bottom: 50px; 
+       align-items: center;
+       justify-content: center;
+       
+        margin-top: 0px;
+     
+    }
+
+    .logo img {
+      transform: scale(0.9);
+    }
+
+    /* Advice box layout */
+    .card {
+        background-color: #2d2039; /* Bakgrundsfärg för advice box */
+        padding: 15px;
+        padding-top: 15px;
+        border-radius: 40px;
+        text-align: center;
+        position: relative;
+        padding-bottom: 50px;
+       width: 260px;
+        transform: scale(1.2);
+       
+        
+    }
+
+    .advice-number {
+        color: #A638F6; /* Färg för "ADVICE #45" */
+        font-size: 12px;
+      
+        
+    }
+
+    .advice-text {
+        font-size: 15px;
+        
+        
+    
+        
+    }
+
+    .divider {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      
+      }
+      
+
+   
+    /* Citatikon nedanför */
+    .new-advice-btn {
+      background-color: #A638F6;
+      border: none;
+      border-radius: 50%;
+      padding: 10px;
+      transition: background-color 0.3s ease;
+      position: absolute;
+      bottom: -30px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      
+      
+    
+      
+        
+        
+    }
+    .new-advice-btn:hover {
+      background-color: #A638F6; 
+      box-shadow: 0 0 20px rgba(206, 201, 210, 0.5);
+      }
+}
